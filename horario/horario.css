@@ -1,0 +1,33 @@
+.horario-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #444;
+  margin-left: 30px;
+  text-align: right;
+  white-space: nowrap; 
+}
+
+.horario-container i {
+  font-size: 16px;
+  color: #ff7f50; 
+}
+
+#horario-atencion {
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.abierto {
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.cerrado {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}

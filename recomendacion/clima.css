@@ -1,0 +1,38 @@
+.clima-container {
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+  margin-left:0%
+  }
+#clima {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: -10px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #ac9565;
+  box-shadow: 0 2px 4px rgba(214, 17, 17, 0.1);
+  max-width: 200px;   
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+#temperatura {
+  font-size: 13px;   
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+#condicion {
+  font-size: 13px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+#recomendacion {
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 2px;
+  color: #333;
+}
+

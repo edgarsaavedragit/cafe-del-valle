@@ -1,0 +1,22 @@
+let frases = [
+  { 'texto': 'El café peruano es reconocido entre los mejores del mundo por su sabor y aroma únicos.' },
+  { 'texto': 'Perú es uno de los principales exportadores de café orgánico a nivel mundial.' },
+  { 'texto': 'Las regiones más productoras de café en Perú son Cajamarca, Junín, Cusco y Amazonas.' },
+  { 'texto': 'El café peruano crece principalmente en altitudes entre 1,200 y 1,800 metros.' },
+  { 'texto': 'Más del 90% del café peruano es cultivado por pequeños productores.' },
+  { 'texto': 'El café de Chanchamayo es uno de los más premiados del país.' },
+  { 'texto': 'En Perú, el café se cultiva bajo sombra de árboles nativos para conservar la biodiversidad.' },
+  { 'texto': 'El café peruano es mayormente de la variedad arábica, conocida por su suavidad y aroma.' },
+  { 'texto': 'Perú cuenta con varias denominaciones de origen para su café, como la de Villa Rica.' },
+  { 'texto': 'En 2017, un café peruano ganó el premio al mejor café especial del mundo en Estados Unidos.' },
+  { 'texto': 'El café llegó a Perú en el siglo XVIII, traído por los colonos europeos.' },
+  { 'texto': 'Muchos caficultores peruanos utilizan métodos de cultivo tradicionales sin químicos.' },
+  { 'texto': 'El café orgánico peruano tiene gran demanda en mercados como Alemania, Estados Unidos y Japón.' },
+  { 'texto': 'El Festival Nacional del Café en Villa Rica celebra cada año la cultura cafetalera del país.' },
+  { 'texto': 'El café peruano puede tener notas de chocolate, frutas cítricas y flores, según la región.' },
+  { 'texto': 'Las cooperativas cafetaleras en Perú ayudan a los pequeños productores a exportar su café.' },
+  { 'texto': 'El café de Cajamarca ha obtenido altos puntajes en la competencia internacional “Cup of Excellence”.' },
+  { 'texto': 'En la selva alta del Perú, el café se cosecha de manera manual para garantizar su calidad.' },
+  { 'texto': 'El clima y el suelo de los Andes aportan al café peruano un perfil de sabor balanceado y aromático.' },
+  { 'texto': 'El consumo interno de café en Perú ha crecido en los últimos años gracias a las cafeterías de especialidad.' }
+];

@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=WDXL+Lubrifont+JP+N&display=swap');
+
+.cuenta-regresiva {
+    font-family: Arial, sans-serif;
+    background: #efefef;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.principal {
+    padding: 50px 50px 30px 50px;
+    background-color: #817a73;
+    border-radius: 20px;
+    box-shadow: 8px 8px rgba(0, 0, 0, 0.2);
+    background-image: url(promo.jpg);
+    background-position: center;
+    animation: zoom 2s infinite alternate ease-in-out;
+}
+
+@keyframes zoom {
+    from { background-size: 100% 100%; }
+    to   { background-size: 120% 120%; } 
+}
+
+.promo, #date {
+    font-family: "WDXL Lubrifont JP N", sans-serif;
+    font-size: 40px;
+    animation: blink 3s infinite;
+    text-shadow: 2px 2px 5px red;
+}
+
+#date {
+   text-align: center;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.contador {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 20px;
+}
+.unidad {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 120px 0 0 0;
+    text-shadow: 2px 2px 5px red;
+}
+.unidad span {
+    font-size: 40px;
+    font-weight: bold;
+}
+.unidad-label {
+    font-size: 15px;
+    margin-top: 5px;
+    color: white;
+}

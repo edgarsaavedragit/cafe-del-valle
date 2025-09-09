@@ -1,0 +1,41 @@
+.curiosities {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 10vh;
+  text-align: center;
+  margin: 25px 0;
+  padding: 0;
+}
+
+.curiosities .contenedor {
+  width: 50vw;
+  max-width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: var(--primary-color);
+  color: orange;
+  font-weight: bold;
+  box-shadow: 8px 8px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor p{
+	margin: 10px 0;
+	color: white;
+	font-size: 12px;
+	font-weight: lighter;
+}
+
+.contenedor button {
+	color: orange;
+	background-color: var(--primary-color);
+	padding: 3px;
+	border-radius: 20px;
+	border: none;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+.contenedor button:hover {
+	color: white;
+}

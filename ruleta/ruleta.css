@@ -1,0 +1,47 @@
+.card-feature {
+  cursor: pointer;
+}
+
+.modal-ruleta {
+  display: none;
+  position: fixed;
+  z-index: 3000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.ruleta-content {
+  background-color: #fff;
+  background-image: url(flecha.png);
+  background-repeat: no-repeat;
+  background-position: right 45%; 
+  background-size: 20px 20px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+#canvasRuleta {
+  margin: 20px auto;
+  display: block;
+}
+
+#btnGirar {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #817a73;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#btnGirar:hover {
+  background-color: #493f3c;
+}

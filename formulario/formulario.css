@@ -1,0 +1,68 @@
+
+
+/* Formulario de Contacto */
+#formSection { 
+	background-color: #fff;
+	padding: 2rem;
+	border-radius: 1rem;
+	box-shadow: 0 0 10px rgba(252, 202, 202, 0.1);
+	margin: 3rem 0;
+	width: 50%;
+	margin: 0 0 10px 25%;
+}
+
+#formSection h2 {
+	font-size: 2.5rem;
+	font-weight: 600;
+	margin-bottom: 2rem;
+	color: var(--dark-color);
+	text-align: center;
+}
+
+#contactForm {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+#contactForm label {
+	font-size: 1.4rem;
+	color: var(--dark-color);
+}
+
+#contactForm input,
+#contactForm textarea {
+	padding: 1rem;
+	font-size: 1.4rem;
+	border: 2px solid #ccc;
+	border-radius: 0.5rem;
+	width: 100%;
+	outline: none;
+	transition: border-color 0.3s ease;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+	border-color: var(--primary-color);
+}
+
+#contactForm button {
+	background-color: var(--primary-color);
+	color: #fff;
+	padding: 1rem 3rem;
+	border: none;
+	border-radius: 3rem;
+	font-size: 1.4rem;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+#contactForm button:hover {
+	background-color: #000;
+}
+
+#formMessage {
+	margin-top: 1.5rem;
+	font-size: 1.4rem;
+	color: var(--primary-color);
+}

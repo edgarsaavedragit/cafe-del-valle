@@ -1,0 +1,51 @@
+button#modeToggle {
+	background-color: var(--primary-color);
+	border: none;
+	color: white;
+	padding: 10px 20px;
+	font-size: 16px;
+	cursor: pointer;
+	position: fixed;
+	top: 5px;
+	right: 20px;
+	border-radius: 5px;
+	z-index: 100;
+}
+
+button#modeToggle:hover {
+	background-color: #333;
+}
+
+body.dark-mode .container,
+body.dark-mode .navbar,
+body.dark-mode .footer {
+	background-color: #333333;
+	color: #ffffff;
+}
+
+body.dark-mode .menu a {
+	color: #ffffff;
+}
+
+body.dark-mode .menu a:hover {
+	color: #fff;
+}
+
+body.dark-mode .card-product,
+body.dark-mode .card-category {
+	background-color: #2c2c2c;
+	color: #fff;
+}
+
+body.dark-mode .card-feature {
+	background-color: #444;
+}
+
+body.dark-mode .content-banner h2 {
+	color: #ffffff;
+}
+
+body.dark-mode .btn-read-more {
+	background-color: #555;
+	color: #fff;
+}
